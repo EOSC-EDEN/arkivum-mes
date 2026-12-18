@@ -1,0 +1,47 @@
+site_name: Arkivum Metadata Extraction Service (MES)
+site_description: Planned standalone metadata extraction through the Arkivum EDEN Wrapper.
+site_url: https://eosc-eden.github.io/arkivum-mes/
+repo_url: https://github.com/EOSC-EDEN/arkivum-mes
+docs_dir: docs
+exclude_docs: |
+  casts/
+  requirements.txt
+  Dockerfile
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Reference:
+      - Service access and availability: reference/service-access.md
+  - Explanation:
+      - Planned extraction workflow: explanation/development.md
+  - Specification: specification.md
