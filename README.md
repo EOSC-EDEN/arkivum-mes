@@ -1,10 +1,15 @@
 # Arkivum Metadata Extraction Service (MES)
 
-**Under development.** Planned standalone metadata extraction through the Arkivum EDEN Wrapper.
+**This service is under development and is not currently available** 
 
-Planned Wrapper service location: `<wrapper-base-url>/mes`. The standalone service is not yet available.
+The Arkivum Metadata Extraction Service (MES) will be an implementation of the EOSC EDEN MES specification. The Arkivum MES service will accept one or more files as input and will return metadata extracted from those files.
 
-- [Documentation site](https://eosc-eden.github.io/arkivum-mes/)
-- [Shared Arkivum EDEN Wrapper documentation](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper)
+The Arkivum MES will be accessible through the [Arkivum EOSC EDEN Wrapper](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper). 
 
-This repository contains service documentation. Tutorials and complete API references will be added following implementation and testing.
+The Arkivum MES is not yet available for use.
+
+Whilst the Arkivum MES is not yet available, some aspects of metadata extraction have already been implemented in the Arkivum Data Quality Service (DQA), which is available for use by EDEN project partners.  More information is here: [Arkivum Data Quality Analysis (DQA) Service](https://github.com/EOSC-EDEN/arkivum-dqa)
+
+
+
+
