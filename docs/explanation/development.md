@@ -1,4 +1,4 @@
-# Planned extraction workflow
+# Planned Metadata Extraction Workflow
 
 EDEN separates file format identification, tool selection and metadata extraction into separate steps.  These are performed by using the respective EDEN services: File Format Identification (FFIS), File Format Service (FFS), Metadata Extraction Service (MES)
 
@@ -15,13 +15,13 @@ flowchart TD
 ```
 
 
-## Identification and tool selection
+## File Format Identification and Selection of Metadata Extraction Tools
 
 The [File Format Identification Service (FFIS)](https://eosc-eden.github.io/arkivum-ffis/) supplies candidate file format identifiers, including PRONOM IDs. 
 
 The File Format Service (FFS) is used as a registry to lookup a file format identifier and determine applicable metadata extraction tools. Tool lookup generally relies on a PRONOM identifier, hence the identification step precedes the lookup and extraction steps.
 
-## Extraction tools
+## Candidate Metadata Extraction Tools
 
 Apache Tika is already used within Arkivum for metadata extraction.  This will be augmented with other tools that may be selected in the EDEN metadata-extraction workflow above and include:
 
